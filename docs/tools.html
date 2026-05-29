@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play Tools — THE GLOAM</title>
+  <meta name="description" content="A live Flashlight dice roller and an interactive, printable character sheet for THE GLOAM." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <main class="wrap" style="padding-top:36px;padding-bottom:80px">
+    <h1 class="content" style="font-family:var(--display);text-align:center;border:none;text-shadow:var(--glow)">Play Tools</h1>
+    <p style="text-align:center;color:var(--muted);margin-top:-10px">
+      Roll the Flashlight System and build a kid. Everything runs in your browser &mdash;
+      characters save locally and print clean for the table. New here?
+      <a href="pregens.html">Grab a ready-made crew member</a>.
+    </p>
+
+    <div class="tool-tabs no-print">
+      <button data-tab="dice" class="active">🎲 Dice Roller</button>
+      <button data-tab="sheet">📝 Character Sheet</button>
+    </div>
+
+    <div id="tab-dice"><div id="dice-tool"></div></div>
+    <div id="tab-sheet" class="hidden"><div id="sheet-tool"></div></div>
+  </main>
+
+  <script src="assets/md.js"></script>
+  <script src="assets/app.js"></script>
+  <script src="assets/dice.js"></script>
+  <script src="assets/sheet.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var tabs = document.querySelectorAll(".tool-tabs button");
+      tabs.forEach(function (b) {
+        b.addEventListener("click", function () {
+          tabs.forEach(function (x) { x.classList.remove("active"); });
+          b.classList.add("active");
+          var t = b.getAttribute("data-tab");
+          document.getElementById("tab-dice").classList.toggle("hidden", t !== "dice");
+          document.getElementById("tab-sheet").classList.toggle("hidden", t !== "sheet");
+        });
+      });
+    });
+  </script>
+</body>
+</html>

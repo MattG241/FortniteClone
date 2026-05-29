@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STATIC — A Complete Adventure for THE GLOAM</title>
+  <meta name="description" content="STATIC: a complete, ready-to-run mystery adventure for THE GLOAM. GM-facing, with maps, NPCs, and handouts." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="toc"></aside>
+    <div class="content">
+      <div class="spoiler-gate" id="spoiler-gate">
+        <h2>⚠ GM Eyes Only</h2>
+        <p>The adventure <strong>STATIC</strong> is written for the Game Master and is
+          <em>full of spoilers</em>. If you intend to play as one of the kids, turn back now &mdash;
+          grab a <a href="pregens.html">pre-gen crew member</a> instead and let your GM read on.</p>
+        <p style="color:var(--muted)">Players ride bikes. GMs read the truth under the town.</p>
+        <button class="btn" id="spoiler-accept">I'm the GM — show me the adventure</button>
+      </div>
+      <article class="hidden" data-md="content/adventure-static.md" data-spoiler="1"></article>
+    </div>
+  </div>
+  <script src="assets/md.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

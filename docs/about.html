@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About &amp; License — THE GLOAM</title>
+  <meta name="description" content="About THE GLOAM, how to play, licensing, and credits." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <main class="wrap content" style="padding:40px 20px 80px;max-width:820px">
+    <h1>About The Gloam</h1>
+    <p><strong>THE GLOAM</strong> is a complete, free tabletop roleplaying game about kids in a
+      small 1980s town facing the supernatural &mdash; and the friendships that get them through it.
+      It's powered by the <strong>Flashlight System</strong>, a quick d6 dice-pool engine tuned for
+      mystery, wonder, and dread.</p>
+
+    <h2>What's Here</h2>
+    <ul>
+      <li><a href="rules.html">Player's Rulebook</a> &mdash; the full rules and eight playbooks.</li>
+      <li><a href="setting.html">Setting</a> &mdash; Marrow Creek, Oregon and the Underneath.</li>
+      <li><a href="bestiary.html">Bestiary</a> &mdash; the things that hunger beneath the town.</li>
+      <li><a href="gm.html">GM's Guide</a> &mdash; how to run it.</li>
+      <li><a href="adventure.html">STATIC</a> &mdash; a complete, ready-to-run adventure (GM-facing).</li>
+      <li><a href="pregens.html">Pre-Gens</a> &mdash; a ready-made crew of five kids.</li>
+      <li><a href="tools.html">Play Tools</a> &mdash; a live dice roller and a printable character sheet.</li>
+    </ul>
+
+    <h2>How to Play (the 60-Second Version)</h2>
+    <ol>
+      <li>One player is the <strong>GM</strong>; everyone else plays a kid (a "PC").</li>
+      <li>Each kid has four Attributes &mdash; <strong>Brains, Brawn, Charm, Guts</strong> &mdash; rated 1–4.</li>
+      <li>When something's risky, roll a pool of d6 equal to your Attribute (plus bonuses).
+        Each <strong>5 or 6</strong> is a Success.</li>
+      <li>Read the result: <strong>0</strong> = Trouble, <strong>1</strong> = Yes but…,
+        <strong>2</strong> = Clean Hit, <strong>3+</strong> = Yes and…</li>
+      <li>Spend <strong>Bonds</strong> and <strong>Pluck</strong> to turn the tide. Watch your <strong>Dread</strong>.
+        Beat the monster by outsmarting it &mdash; together.</li>
+    </ol>
+
+    <h2>Deploying This Site</h2>
+    <p>The whole site is static files in the <code>/docs</code> folder &mdash; no build step, no servers,
+      no paid services. To put it live for free on <strong>GitHub Pages</strong>:</p>
+    <ol>
+      <li>Push this repository to GitHub.</li>
+      <li>In <em>Settings → Pages</em>, set the source to your branch and the <code>/docs</code> folder
+        (or let the included GitHub Actions workflow deploy it automatically).</li>
+      <li>Your site goes live at <code>https://&lt;user&gt;.github.io/&lt;repo&gt;/</code>.</li>
+    </ol>
+    <p>To preview locally, run a tiny web server from the <code>docs</code> directory
+      (the pages fetch Markdown, which browsers block over <code>file://</code>):</p>
+    <pre class="codeblock"><code>cd docs
+python3 -m http.server 8000
+# then open http://localhost:8000</code></pre>
+
+    <h2>License</h2>
+    <p>The game text, setting, rules, and artwork descriptions are original work, released under the
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative
+      Commons Attribution 4.0</a> license &mdash; play it, remix it, run it at your table, share it.
+      The website's source code is released under the <strong>MIT License</strong>.</p>
+
+    <h2>A Note on Inspiration</h2>
+    <p>The Gloam is a love letter to a whole genre of 1980s small-town horror and adventure stories.
+      It is <strong>entirely original</strong> and uses no names, characters, places, or trademarks from
+      any film, television series, novel, or game. It is not affiliated with, endorsed by, or derived
+      from any existing franchise. Any resemblance is the resemblance of a shared campfire.</p>
+  </main>
+  <script src="assets/md.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
